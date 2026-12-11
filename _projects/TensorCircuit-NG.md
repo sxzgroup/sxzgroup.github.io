@@ -35,6 +35,8 @@ TensorCircuit-NG has rapidly become a foundational tool for quantum computing wo
 
 - The whitepaper for TensorCircuit of v0.x: {% cite Zhang2022_tc %}
 
+- The whitepaper for TensorCircuit-NG: {% cite Zhang2026_tcng %}
+
 ## History of the package
 
 See [here](https://github.com/tensorcircuit/tensorcircuit-ng/blob/master/HISTORY.md) for the brief history of TensorCircuit.
